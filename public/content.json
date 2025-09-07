@@ -1,0 +1,198 @@
+{
+  "hero": {
+    "title": "Lavangue",
+    "subtitle": "Productora de eventos y catering",
+    "tagline": "Donde la innovación y la sofisticación se unen para crear experiencias excepcionales",
+    "cta": "Reserva"
+  },
+  "about": {
+    "title": "Nosotros",
+    "description": "En Lavangue, nos especializamos en la producción integral de eventos y en brindar un servicio de catering de alta calidad. Desde la planificación y coordinación hasta la decoración y el entretenimiento, nos encargamos de cada aspecto para que disfrutes de una experiencia única con un gran equipo de profesionales."
+  },
+  "services": [
+    {
+      "name": "Buffet en estaciones",
+      "description": "Un buffet en estaciones es una forma dinámica y versátil de presentar alimentos en eventos, permitiendo a los invitados explorar una amplia gama de sabores y ofrece una experiencia culinaria más participativa y entretenida.",
+      "options": [
+        {
+          "name": "Buffet Criollo",
+          "description": "Comida tradicional peruana como lomo saltado, arroz con pollo, sopa seca, anticuchos, ají de gallina, ceviche, entre otros."
+        },
+        {
+          "name": "Buffet Marino",
+          "description": "Opciones del mar: ceviches, tiraditos, arroz con marisco, chaufa, pulpo a la plancha, pescados como salmón o trucha."
+        },
+        {
+          "name": "Buffet Nikei",
+          "description": "Fusión peruano-japonesa con platos como tiradito de atún, makis con toques peruanos, anticuchos de pulpo."
+        },
+        {
+          "name": "Buffet Amazónico",
+          "description": "Platos característicos de la Amazonía: tacacho con cecina, patacones, chaufa de cecina."
+        },
+        {
+          "name": "Buffet de Causas",
+          "description": "Capas de papa amarilla con diversos rellenos como atún, pollo o pulpo."
+        },
+        {
+          "name": "Buffet de Anticuchos",
+          "description": "Brochetas de carne marinada, con opciones de res, pollo, pescado y vegetarianos."
+        },
+        {
+          "name": "Buffet Saludable y Orgánico",
+          "description": "Opciones saludables con ingredientes frescos y naturales de la gastronomía peruana."
+        },
+        {
+          "name": "Buffet de Pastas",
+          "description": "Variedad de pastas con diferentes salsas e ingredientes frescos."
+        }
+      ]
+    },
+    {
+      "name": "Aperitivos",
+      "description": "Bocados ligeros y creativos servidos antes del plato principal, diseñados para abrir el apetito.",
+      "options": [
+        "Canapés y tostadas",
+        "Anticuchos",
+        "Brochetas",
+        "Mariscos",
+        "Ceviche",
+        "Tamales",
+        "Causa rellena",
+        "Empanadas",
+        "Papa rellena",
+        "Tequeños"
+      ]
+    },
+    {
+      "name": "Estación de Quesos",
+      "description": "Una experiencia exótica con quesos, embutidos, frutas, panes y decoración sofisticada.",
+      "options": [
+        "Variedad de quesos",
+        "Pan y galletas",
+        "Frutas frescas y secas",
+        "Frutos secos",
+        "Embutidos",
+        "Mermeladas",
+        "Aceitunas y encurtidos",
+        "Decoraciones"
+      ]
+    },
+    {
+      "name": "Coffee Break",
+      "description": "Más allá del café, ofrece una selección gourmet de bocados dulces y salados, con bebidas y frutas.",
+      "options": [
+        "Bocadillos dulces",
+        "Bocadillos salados",
+        "Brochetas de frutas",
+        "Tabla de quesos y embutidos",
+        "Jugos y bebidas calientes",
+        "Frutas y yogurt"
+      ]
+    },
+    {
+      "name": "Walking Dinner",
+      "description": "Una experiencia gastronómica premium, donde los invitados disfrutan bocados mientras se mezclan.",
+      "options": [
+        "Causitas",
+        "Tiradito",
+        "Empanadas y Tequeños",
+        "Brochetas",
+        "Ceviche",
+        "Bocadillos y Canapés",
+        "Choritos a la Chalaca",
+        "Choritos a la Parmesana",
+        "Postres variados"
+      ]
+    },
+    {
+      "name": "Postres Personales",
+      "description": "Pequeñas obras maestras con presentación impecable y explosión de sabores.",
+      "options": [
+        "Tiramisú",
+        "Crema volteada",
+        "Mousse",
+        "Alfajores",
+        "Suspiro limeño",
+        "Brownie",
+        "Crème brûlée",
+        "Cupcakes"
+      ]
+    },
+    {
+      "name": "Desayunos",
+      "description": "Opciones matutinas diseñadas para preparar a los invitados para un día lleno de éxito.",
+      "options": [
+        "Estación criolla",
+        "Bocadillos salados",
+        "Estación de frutas y yogurt",
+        "Panes, embutidos y quesos",
+        "Estación de ensaladas",
+        "Estación de bebidas"
+      ]
+    },
+    {
+      "name": "Bartender",
+      "description": "Profesionales en coctelería para añadir sofisticación y elegancia a tu evento."
+    },
+    {
+      "name": "Anfitrionas",
+      "description": "Embajadoras del evento que elevan cada momento y aseguran una experiencia impecable."
+    },
+    {
+      "name": "Cantantes",
+      "description": "Artistas que transforman la atmósfera de los eventos con talento vocal excepcional."
+    },
+    {
+      "name": "Equipo de seguridad",
+      "description": "Profesionales que garantizan la seguridad y tranquilidad de tu evento."
+    },
+    {
+      "name": "Azafatas",
+      "description": "Recepción elegante y profesional para dar la bienvenida a los invitados."
+    },
+    {
+      "name": "DJ",
+      "description": "Expertos en crear una experiencia musical dinámica y sofisticada."
+    },
+    {
+      "name": "Decoraciones",
+      "description": "Elementos decorativos que complementan el tema y ambiente del evento."
+    }
+  ],
+  "memberships": [
+    {
+      "type": "Platinum",
+      "price": 50,
+      "benefits": [
+        "Acceso prioritario y preferencial",
+        "Experiencias personalizadas",
+        "Consultoría y asesoramiento",
+        "Eventos networking",
+        "Asesoría de imagen personal",
+        "Descuentos permanentes",
+        "Acceso a clubes privados"
+      ]
+    },
+    {
+      "type": "VIP",
+      "price": 90,
+      "benefits": [
+        "Eventos internacionales",
+        "Acceso para artistas y celebridades",
+        "Descuentos en marcas premium",
+        "Regalos de lujo anuales",
+        "Eventos exclusivos",
+        "Colaboraciones con marcas de lujo",
+        "Línea directa VIP"
+      ]
+    }
+  ],
+  "contact": {
+    "location": "Lima, Perú",
+    "hours": "Atención 24 horas",
+    "email": "cateringlavangue@gmail.com",
+    "phone": "+51 902 068 980",
+    "cta": "Reserva vía WhatsApp"
+  }
+}
